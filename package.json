@@ -1,0 +1,17 @@
+{
+  "name": "node-notes-practice",
+  "version": "1.0.0",
+  "description": "Node.js notes CLI practice",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "note": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
